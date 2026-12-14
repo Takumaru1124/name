@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #17151e;
+    font-family: "Segoe UI", "Noto Sans JP", sans-serif;
+}
+
+.card {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    overflow: hidden;
+    padding: 22px;
+    color: white;
+    border-radius: 12px;
+    background:
+        radial-gradient(circle at 100% 0%,
+            #aa80ed 0%, transparent 45%),
+        linear-gradient(135deg, #211831, #100e18);
+    border: 1px solid #a77ce5;
+    box-shadow: 0 10px 35px #0008;
+}
+
+/* 装飾 */
+.card::before {
+    content: "";
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    right: -65px;
+    bottom: -90px;
+    border: 1px solid #ffffff55;
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 15px #ffffff0a,
+        0 0 0 30px #ffffff08;
+}
+
+.card::after {
+    content: "✦";
+    position: absolute;
+    right: 24px;
+    top: 22px;
+    color: #e4d1ff;
+    font-size: 22px;
+}
+
+.label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #d2b8ff;
+}
+
+.name {
+    margin-top: 17px;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.role {
+    margin-top: 5px;
+    font-size: 10px;
+    color: #c9a9ff;
+    letter-spacing: 2px;
+}
+
+.line {
+    width: 38px;
+    height: 2px;
+    margin: 15px 0;
+    background: #aa80ed;
+}
+
+.description {
+    font-size: 10px;
+    line-height: 1.8;
+    color: #ded7eb;
+}
+
+.contact {
+    position: absolute;
+    left: 22px;
+    bottom: 18px;
+    font-size: 9px;
+    color: #cbb9e8;
+    letter-spacing: 0.5px;
+}
+
+.number {
+    position: absolute;
+    right: 20px;
+    bottom: 18px;
+    font-size: 9px;
+    color: #ffffff66;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="label">PERSONAL PROFILE</div>
+
+    <div class="name">YOUR NAME</div>
+    <div class="role">CREATOR / DEVELOPER</div>
+
+    <div class="line"></div>
+
+    <div class="description">
+        Creative ideas & Digital works.<br>
+        Welcome to my profile.
+    </div>
+
+    <div class="contact">
+        ✉ your@example.com
+    </div>
+
+    <div class="number">01 / 01</div>
+</div>
+
+</body>
+</html>
